@@ -1,3 +1,3 @@
 immi is an assistive technology and personal education platform to support non-native language speakers' adaption to their new environment and learn, powered by ElevenLabs and a facial API. Therefore, translating and speaking into the user's native languages with progression to familiar accents naturally comforts and provides familiarity to the new language.
 
-developed for DeltaHacks 12, winner of Best Use of ElevenLabs, out of 170+ teams
+developed for DeltaHacks 12; winner of Best Use of ElevenLabs, out of 170+ teams
